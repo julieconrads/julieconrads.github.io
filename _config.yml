@@ -22,7 +22,7 @@ lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 # untranslated pages fall back to English.
 languages: ["en", "de"]
 default_lang: "en"
-exclude_from_localization: ["assets", "robots.txt", "sitemap.xml", "feed.xml", "CNAME", ".nojekyll"]
+exclude_from_localization: ["assets", "robots.txt", "sitemap.xml", "feed.xml", "CNAME", ".nojekyll", "tasks"]
 parallel_localization: false
 icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
@@ -237,6 +237,10 @@ defaults:
     values:
       sitemap: false
   - scope:
+      path: "tasks"
+    values:
+      sitemap: false
+  - scope:
       path: ""
     values:
       lang: en
@@ -251,7 +255,7 @@ sass:
 
 jekyll-minifier:
   compress_javascript: false # set to false since we are using terser as the js minifier
-  exclude: ["robots.txt", "assets/js/search/*.js"]
+  exclude: ["robots.txt", "assets/js/search/*.js", "tasks/*"]
 
 # -----------------------------------------------------------------------------
 # Terser
